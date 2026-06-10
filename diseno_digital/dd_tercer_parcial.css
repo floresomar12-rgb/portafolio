@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background: #ffcdcd;
+}
+
+#contenedor {
+    width: 1300px;
+    min-height: 100vh;
+    background: #f8e2e2;
+    margin: 40px auto;
+    box-shadow: 0 1px 25px rgba(245, 139, 139, 0.836);
+}
+
+header {
+    width: 100%;
+    height: 350px;
+    background: #f3adad;
+}
+
+#baner {
+    width: 100%;
+    height: 350px;
+    background: #ffcdcd;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #6d2c2c;
+    font-size: 85px;
+    font-weight: 200;
+    text-align: center;
+    line-height: 350px;
+    letter-spacing: -2px;
+}
+
+nav {
+    height: 75px;
+    width: 100%;
+    background: #f8bcbc;
+    text-align: center;
+    border-top: 1px solid #cfa3a3;
+    border-bottom: 1px solid #ffb8b8;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav a {
+    color: #666;
+    text-decoration: none;
+    padding: 0 80px;
+    line-height: 75px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+main {
+    display: flex;
+    background: #000000;
+    min-height: 600px;
+}
+
+#izquierda {
+    width: 600px;
+    background: #111111;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.img-placeholder {
+    width: 500px;
+    height: 160px;
+    background: #2a2a2a;
+    border: 2px dashed #555;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-placeholder::after {
+    content: 'Imagen de tarea';
+    color: #555;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+#derecha {
+    width: 700px;
+    background: #ebcece;
+    padding: 0 60px 60px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.tarea-bloque {
+    margin-top: 55px;
+}
+
+.tarea-bloque h2 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #6d2c2c;
+    margin-bottom: 12px;
+}
+
+.tarea-bloque p {
+    font-size: 17px;
+    color: #7a5050;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+footer {
+    height: 75px;
+    width: 100%;
+    background: #ffe6e6;
+    clear: both;
+    line-height: 75px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    text-align: center;
+    color: #444;
+    border-top: 1px solid #cfa3a3;
+}

@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background: #ffaaaa;
+}
+
+#contenedor {
+    width: 1300px;
+    min-height: 2725px;
+    background: #f8e2e2;
+    margin: 40px auto;
+    box-shadow: 0 1px 25px rgba(245, 139, 139, 0.836);
+}
+
+header {
+    width: 100%;
+    height: 350px;
+    background: #f3adad;
+}
+
+#baner {
+    width: 100%;
+    height: 350px;
+    background: #ffcdcd;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #6d2c2c;
+    font-size: 85px;
+    font-weight: 200;
+    text-align: center;
+    line-height: 350px;
+    letter-spacing: -2px;
+}
+
+nav {
+    height: 75px;
+    width: 100%;
+    background: #f8bcbc;
+    text-align: center;
+    border-top: 1px solid #cfa3a3;
+    border-bottom: 1px solid #ffb8b8;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav a {
+    color: #666;
+    text-decoration: none;
+    padding: 0 80px;
+    line-height: 75px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+main {
+    display: flex;
+    background: #000000;
+}
+
+#izquierda {
+    width: 600px;
+    height: 2225px;
+    background: #000000;
+}
+
+#izquierda img {
+    height: 650px;
+    width: 500px;
+    display: block;
+    margin: 50px auto;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+#derecha {
+    width: 700px;
+    height: 2225px;
+    background: #ebcece;
+    padding: 0 60px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+#derecha h2 {
+    font-size: 32px;
+    font-weight: 400;
+    color: #ffffff;
+    margin-top: 80px;
+    margin-bottom: 20px;
+}
+
+#derecha p {
+    font-size: 18px;
+    color: #a0a0a0;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.bloque2, .bloque3 {
+    background: none;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.bloque2 {
+    margin-top: 575px;
+}
+
+.bloque2 h2, .bloque3 h2 {
+    font-size: 32px;
+    font-weight: 400;
+    color: #e6b8b8;
+    margin-bottom: 20px;
+}
+
+.bloque2 p, .bloque3 p {
+    font-size: 18px;
+    color: #a0a0a0;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.bloque3 {
+    margin-top: 625px;
+}
+
+footer {
+    height: 75px;
+    width: 100%;
+    background: #ffe6e6;
+    clear: both;
+    line-height: 75px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    text-align: center;
+    color: #444;
+    border-top: 1px solid #1a1a1a;
+}
